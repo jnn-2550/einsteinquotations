@@ -1,0 +1,49 @@
+*{
+  padding: 0;
+  margin: 0;
+  box-sizing: border-box;
+}
+
+body{
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background-color: #1f1f1f;
+}
+.main-container{
+  background-color: #fff;
+  flex:0 80%;
+  text-align: center;
+  padding: 5rem 2rem;
+  border-radius: 10px;
+}
+
+.heading{
+  font-size: 2em;
+  font-weight: 600;
+}
+blockquote{
+  padding: 2rem;
+  background-color: bisque;
+  border-left: 4px solid #00f;
+  margin: 10px 0;
+  cursor: pointer;
+}
+
+.buttonhtml{
+  padding: 0.5rem 1.5rem;
+  cursor: pointer;
+  font-family: fantasy;
+  border: none;
+  background-color: #f00;
+  color: #fff;
+  border-radius: 15px;
+  transition: all 0.3s ease-in-out;
+}
+
+.author{
+  margin: 15px 0;
+  font-size: 2em;
+  color: #2e2c2c;
+}
